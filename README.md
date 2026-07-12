@@ -1,16 +1,32 @@
-## Hi there 👋
+# 👋 Salut, je suis Jean Eudes AKA
 
-<!--
-**geoexpert-site/geoexpert-site** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Doctorant en Géographie physique (option Hydrologie et Environnement)
+📍 Ingénieur Géomatique à l'Agence de Gestion Foncière (AGEF), Abidjan, Côte d'Ivoire
+🧭 10 ans d'expérience en cartographie SIG, collecte de données terrain, analyse spatiale
 
-Here are some ideas to get you started:
+## 🚀 Ce que je construis
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Je suis fondateur de **GeoExpert Academy & Consulting**, un centre de formation et de
+consulting en géomatique pour les professionnels du BTP, de l'agriculture, de
+l'urbanisme, des mines et bien d'autres secteurs.
+
+🌐 Site : [geoexpertacademy.ci](https://geoexpertacademy.ci)
+
+## 🛠️ Ce que j'apprends actuellement
+
+Je me forme en développement web (HTML, CSS, JavaScript, Leaflet.js) pour construire
+et maintenir moi-même l'infrastructure numérique de mon académie.
+
+## 🗺️ Compétences
+
+- SIG : QGIS, ArcGIS / ArcMap
+- Télédétection : Google Earth Engine
+- Cartographie & analyse spatiale
+- Développement web : HTML/CSS/JS, Leaflet.js
+
+## 📫 Me contacter
+
+- WhatsApp : [07 87 01 50 30](https://wa.me/2250787015030)
+- Email : contact@geoexpertacademy.ci
+- TikTok : [@geoexpertacademy](https://www.tiktok.com/@geoexpertacademy)
+- LinkedIn : [GeoExpert Academy & Consulting](https://www.linkedin.com/company/geoexpert-academy-consulting)
